@@ -67,4 +67,4 @@ This project currently contains the React frontend. Backend integration, databas
 
 ## Author
 
-M.sunmathi
+M.Sunmathi
