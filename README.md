@@ -1,70 +1,70 @@
-# Finance App – Personal Finance Dashboard
+# Getting Started with Create React App
 
-## About the Project
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-Finance App is a personal finance dashboard developed using React.js. It provides a centralized interface for viewing financial information, managing income and expenses, tracking assets, and understanding spending patterns.
+## Available Scripts
 
-The application uses charts and visual summaries to make financial information easier to understand.
+In the project directory, you can run:
 
-## Features
+### `npm start`
 
-- **Dashboard:** Displays total income, total expenses, net savings, and net worth.
-- **Transaction Management:** Provides options to add, update, and delete expense records, along with category filtering and search.
-- **Asset Management:** Displays an asset portfolio and its breakdown across different asset categories.
-- **Financial Analytics:** Shows savings growth and category-wise spending trends through charts.
-- **Spending Insights:** Includes unusual spending detection and expense forecast sections in the dashboard.
+Runs the app in the development mode.\
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-## Technologies Used
+The page will reload when you make changes.\
+You may also see any lint errors in the console.
 
-- React.js
-- JavaScript
-- HTML5
-- CSS3
-- Tailwind CSS
-- Recharts
+### `npm test`
 
-## Getting Started
+Launches the test runner in the interactive watch mode.\
+See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-Follow these steps to run the application locally.
+### `npm run build`
 
-### Prerequisites
+Builds the app for production to the `build` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
 
-- Node.js
-- npm
+The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!
 
-### Installation
+See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-1. Clone the repository:
+### `npm run eject`
 
-   git https://github.com/sunmathi501-maker/finance-management-app
+**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-2. Navigate to the project directory:
+If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-   cd finance-app
+Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-3. Install the dependencies:
+You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-   npm install
+## Learn More
 
-4. Start the application:
+You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
-   npm start
-  
-5. Open your browser and visit:
+To learn React, check out the [React documentation](https://reactjs.org/).
 
-   http://localhost:3000
+### Code Splitting
 
-## Project Status
+This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-This project currently contains the React frontend. Backend integration, database connectivity, and user authentication (login and registration) have not yet been implemented.
+### Analyzing the Bundle Size
 
-## Future Enhancements
+This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
 
-- Backend and database integration.
-- User login and registration.
-- Persistent storage of financial records.
-- Improvements to financial reports and analytics.
+### Making a Progressive Web App
 
-## Author
+This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
 
-M.Sunmathi
+### Advanced Configuration
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+
+### Deployment
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+
+### `npm run build` fails to minify
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
